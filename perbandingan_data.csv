@@ -1,0 +1,10 @@
+aspek,brute_force,backtracking
+jumlah_item,10,10
+jumlah_kombinasi_teoritis,1024,<1024
+kapasitas_maksimum,55 kg,55 kg
+solusi_optimal,Ya,Ya
+nilai_maksimum,Sama (optimal),Sama (optimal)
+total_berat_solusi,<=55 kg,<=55 kg
+cabang_tidak_valid,Tetap dievaluasi,Dipangkas (pruning)
+jumlah_simpul_dievaluasi,1024,240
+efisiensi_pencarian,Rendah,Tinggi
